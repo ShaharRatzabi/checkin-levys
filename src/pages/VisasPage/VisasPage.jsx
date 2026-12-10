@@ -121,10 +121,10 @@ const VISA_DATA = [
       "מחיר הביטוח אינו כלול בויזה, הוא משתנה בהתאם לכמות השהייה, והמצב הבריאותי של כל אדם",
     ],
     links: [
-      { name: "הנפקת ויזה אונליין", url: "https://did.li/VisaZanzibar" },
+      { name: "הנפקת ויזה אונליין", url: "https://visa.immigration.go.tz/" },
       {
         name: "רכישת ביטוח בריאות פנימי",
-        url: "https://did.li/ZanzibarInsurance",
+        url: "https://visitzanzibar.go.tz/insurance",
       },
     ],
   },
