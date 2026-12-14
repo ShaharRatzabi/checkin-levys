@@ -9,7 +9,7 @@ const LINKS_DATA = [
     desc: "הכי זול והכי קל | קוד קופון עם הנחה Checkin10",
   },
   {
-    href: "https://tinyurl.com/CHECK-IN-Attractions",
+    href: "https://is.gd/CheckIn_Attractions",
     Icon: Compass,
     title: "אטרקציות בכל רחבי העולם",
     desc: "האתר המוביל GetYourGuide | שירות בעברית ושת״פ רשמי איתנו",
