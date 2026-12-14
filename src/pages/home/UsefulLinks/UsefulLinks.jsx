@@ -33,7 +33,7 @@ const LINKS_DATA = [
     desc: "שירות לקוחות בעברית | שת״פ רשמי איתנו",
   },
   {
-    href: "https://tinyurl.com/12go-CHECK-IN-Transfers",
+    href: "https://is.gd/CHECK_IN_Transfers",
     Icon: Ship,
     title: "מעבורות בתאילנד",
     desc: "המערכת המובילה 12go | מעבורות והסעות בכל רחבי אסיה | שת״פ רשמי איתנו",
